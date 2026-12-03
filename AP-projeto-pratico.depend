@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1796162508 source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
+	"bicicletas.h"
+	"common.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1796159939 /home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
+
+1796162437 /home/toaster/GitHub/AP-projeto-pratico/common.h
+
+1796162975 source:/home/toaster/GitHub/AP-projeto-pratico/ficheiros.c
+	"ficheiros.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"common.h"
+
+1796163207 /home/toaster/GitHub/AP-projeto-pratico/ficheiros.h
+
+1796162807 source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+

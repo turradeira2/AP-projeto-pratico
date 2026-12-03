@@ -1,0 +1,29 @@
+#include "ficheiros.h"
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+INCLU
+void criarFicheiro(char *filename)
+{
+    FILE *file = fopen(filename,"wb");
+    if (file == NULL)
+    {
+        printf("Erro ao criar o ficheiro!\n");
+        return 1;
+    }
+    fclose(file);
+}
+
+/*
+void lerFicheiro(int bin, char *filename)
+{
+    if(bin == 0)
+    {
+        FILE *file = fopen(filename,"r");
+
+    }
+
+}
+*/
