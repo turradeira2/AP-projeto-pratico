@@ -7,7 +7,3 @@
 #include "common.h"
 
 
-
-int bicicletasInstall()
-{
-}

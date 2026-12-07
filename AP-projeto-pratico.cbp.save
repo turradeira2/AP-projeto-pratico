@@ -40,6 +40,10 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="ficheiros.h" />
+		<Unit filename="installer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="installer.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>
