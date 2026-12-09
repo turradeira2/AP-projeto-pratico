@@ -4,15 +4,16 @@
 #include <stdlib.h>
 #include <locale.h>
 
-INCLU
+#include "common.h"
+
 void criarFicheiro(char *filename)
 {
     FILE *file = fopen(filename,"wb");
     if (file == NULL)
     {
-        printf("Erro ao criar o ficheiro!\n");
-        return 1;
+        printf("ERRO A CRIAR FICHEIRO!\n")
     }
+
     fclose(file);
 }
 

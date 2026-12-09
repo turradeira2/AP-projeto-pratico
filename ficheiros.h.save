@@ -1,8 +1,7 @@
 #ifndef FICHEIROS_H_INCLUDED
 #define FICHEIROS_H_INCLUDED
 
-#define BICICLETA_FICHEIRO 'bicicletas.dat'
 
-int criarFicheiro(char *filename);
+void criarFicheiro(char *filename);
 
 #endif // FICHEIROS_H_INCLUDED

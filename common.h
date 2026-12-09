@@ -1,8 +1,14 @@
+#pragma once
+
 #ifndef COMMON_H_INCLUDED
 #define COMMON_H_INCLUDED
+
+
 
 #define CAPACIDADE_MAX 70
 #define LIMIAR_DIARIO 8 //HORAS
 #define DESCONTO_LONGA_DURACAO 20 //%
+
+
 
 #endif // COMMON_H_INCLUDED

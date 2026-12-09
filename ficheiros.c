@@ -7,13 +7,15 @@
 #include "common.h"
 
 int criarFicheiro(char *filename)
-{1
+{
     FILE *file = fopen(filename,"wb");
     if (file == NULL)
     {
         return 1;
     }
+
     fclose(file);
+    return 0;
 }
 
 /*
