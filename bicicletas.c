@@ -8,7 +8,7 @@
 
 const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 
-Bicicleta* alocaBicicletas(int nId, nTipo, int nEstado)
+Bicicleta* alocaBicicletas(int nId, char nTipo[], char nEstado[])
 {
     Bicicleta* bicicleta;
     bicicleta = (Bicicleta*)malloc(sizeof(Bicicleta));
@@ -19,8 +19,8 @@ Bicicleta* alocaBicicletas(int nId, nTipo, int nEstado)
     }
 
     bicicleta->id = nId;
-    bicicleta->tipo = nTipo; /*TODO: FIX*/
-    bicicleta->estado = nEstado;
+    //bicicleta->tipo = nTipo; /*TODO: FIX*/
+    //bicicleta->estado = nEstado;
 
 }
 
