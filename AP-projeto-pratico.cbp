@@ -31,6 +31,19 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
+		<Unit filename="bicicletas.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="bicicletas.h" />
+		<Unit filename="common.h" />
+		<Unit filename="ficheiros.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="ficheiros.h" />
+		<Unit filename="installer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="installer.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>
