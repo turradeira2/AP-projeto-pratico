@@ -8,7 +8,7 @@
 
 const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 
-Bicicleta* alocaBicicletas(int nId, int nTipo, int nEstado)
+Bicicleta* alocaBicicletas(int nId, nTipo, int nEstado)
 {
     Bicicleta* bicicleta;
     bicicleta = (Bicicleta*)malloc(sizeof(Bicicleta));
@@ -19,20 +19,21 @@ Bicicleta* alocaBicicletas(int nId, int nTipo, int nEstado)
     }
 
     bicicleta->id = nId;
-    bicicleta->tipo = nTipo;
+    bicicleta->tipo = nTipo; /*TODO: FIX*/
     bicicleta->estado = nEstado;
 
 }
 
 void bicicletasInstaller()
 {
+
     FILE* reader = fopen(file_bicicletas_inst,"r");
     if(reader == NULL)
     {
         printf("ERRO A ABRIR FICHEIRO!\n");
         exit(1);
     }
-    fscanf(reader,"%d", )
+    //fscanf(reader,"%d", )//TODO FINISH
 
 }
 
