@@ -6,25 +6,18 @@
 
 #include "common.h"
 
-void criarFicheiro(char *filename)
+int criarFicheiro(char *filename)
 {
     FILE *file = fopen(filename,"wb");
     if (file == NULL)
     {
-        printf("ERRO A CRIAR FICHEIRO!\n")
+        return 1;
     }
 
     fclose(file);
+    return 0;
 }
 
-/*
-void lerFicheiro(int bin, char *filename)
-{
-    if(bin == 0)
-    {
-        FILE *file = fopen(filename,"r");
+void escreverFicheiro();
 
-    }
 
-}
-*/

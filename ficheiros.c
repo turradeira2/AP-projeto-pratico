@@ -18,14 +18,6 @@ int criarFicheiro(char *filename)
     return 0;
 }
 
-/*
-void lerFicheiro(int bin, char *filename)
-{
-    if(bin == 0)
-    {
-        FILE *file = fopen(filename,"r");
+void escreverFicheiro();
 
-    }
 
-}
-*/

@@ -19,21 +19,32 @@ Bicicleta* alocaBicicletas(int nId, char nTipo[], char nEstado[])
     }
 
     bicicleta->id = nId;
-    //bicicleta->tipo = nTipo; /*TODO: FIX*/
+    //bicicleta->tipo = (Bicicleta*) nTipo(nId * nTipo * size(Bicicleta.tipo)); /*TODO: FIX*/
     //bicicleta->estado = nEstado;
 
 }
 
 void bicicletasInstaller()
 {
-
+    int linha = 0;
+    char buffer[256];
     FILE* reader = fopen(file_bicicletas_inst,"r");
     if(reader == NULL)
     {
         printf("ERRO A ABRIR FICHEIRO!\n");
         exit(1);
     }
-    //fscanf(reader,"%d", )//TODO FINISH
+
+    while(fgetc(buffer,linha,reader))
+    {
+        if(strcmp(buffer, "<") = NULL || strcmp(buffer,""))
+        {
+
+        }
+        linha++;
+    }
+
+    fscanf(reader,"%d %20s %c",Bicicleta.id, Bicicleta.tipo, Bicicleta.estado );//TODO FINISH
 
 }
 
