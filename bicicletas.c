@@ -6,8 +6,7 @@
 #include <string.h>
 
 #include "common.h"
-#include "structs.h"
-#include "tipos.h"
+
 
 #define MAX_BICICLETAS 100
 
@@ -24,21 +23,12 @@ Bicicleta* alocaBicicletas(int nId, char nTipo[], char nEstado[])
     }
 
     bicicleta->id = nId;
-    if (strcmp(nTipo, "BTT") == 0)
-        bicicleta->tipo = BTT;
-    else if (strcmp(nTipo, "ESTRADA") == 0)
-        bicicleta->tipo = ESTRADA;
-    else if (strcmp(nTipo, "ELETRICA") == 0)
-        bicicleta->tipo = ELETRICA;
-    else if (strcmp(nTipo, "INFANTIL") == 0)
-        bicicleta->tipo = INFANTIL;
-    else
-    {
-        free(bicicleta);
-        return NULL;
-    }
 
-    bicicleta->estado = (EstadoBclt)nEstado[0];
+    strcpy(bicicleta->tipo, nTipo);
+
+    bicicleta->estado = nEstado;
+
+    return bicicleta;
 
 }
 
@@ -48,23 +38,25 @@ void bicicletasInstaller()
     int linha = 0;
     char buffer[256];
     FILE* reader = fopen(file_bicicletas_inst,"r");
+
     if(reader == NULL)
     {
         printf("ERRO A ABRIR FICHEIRO!\n");
         exit(1);
     }
 
-    while(fgets(buffer,sizeof(buffer),reader) != NULL) // aqui sai o linha, entra sizeof(buffer) comotamanho maximo
+    fgets(buffer,sizeof(buffer),reader); //isto é para ignorar o cabeçalho no txt de instalaçao
+
+    while(fscanf(reader, "%d %19s %c", &id, tipo, &estado) == 3)
     {
-        if(strcmp(buffer, "<") == NULL || strcmp(buffer,""))//isto é para ignorar o cabeçalho no txt de instalaçao
+        if(strcmp(buffer, "<") == NULL || strcmp(buffer,""))
         {
             fscanf(reader,"%d %20s %c",&Bicicleta.id, &Bicicleta.tipo, &Bicicleta.estado );//TODO FINISH
 
         }
-        linha++;
+        //linha++;
     }
     fclose(reader);
-    //fscanf(reader,"%d %20s %c",&Bicicleta.id, Bicicleta.tipo, &Bicicleta.estado );//TODO FINISH
 
 }
 
