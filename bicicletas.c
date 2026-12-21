@@ -7,35 +7,28 @@
 
 #include "common.h"
 
-
-#define MAX_BICICLETAS 100
-
 const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 
-Bicicleta* alocaBicicletas(int nId, char nTipo[], char nEstado[])
+Bicicleta* alocaBicicletas()
 {
-    bicicleta = (Bicicleta*)malloc(sizeof(Bicicleta));
+    Bicicleta* bicicletas = (Bicicleta*)malloc(CAPACIDADE_MAX * sizeof(Bicicleta));
 
-    if (bicicleta == NULL)
+    if (bicicletas == NULL)
     {
         printf("MEMORIA INSUFICIENTE!\n");
         return NULL;
     }
 
-    bicicleta->id = nId;
-
-    strcpy(bicicleta->tipo, nTipo);
-
-    bicicleta->estado = nEstado;
-
-    return bicicleta;
-
+    return bicicletas;
 }
 
 void bicicletasInstaller()
 {
+    int id;
+    char tipo[20];
+    char estado;
+    int contador = 0;
 
-    int linha = 0;
     char buffer[256];
     FILE* reader = fopen(file_bicicletas_inst,"r");
 
@@ -47,17 +40,31 @@ void bicicletasInstaller()
 
     fgets(buffer,sizeof(buffer),reader); //isto é para ignorar o cabeçalho no txt de instalaçao
 
+    Bicicleta* bicicletas = alocaBicicletas();
+
+    if(bicicletas == NULL)
+    {
+        fclose(reader);
+        return;
+    }
+
     while(fscanf(reader, "%d %19s %c", &id, tipo, &estado) == 3)
     {
-        if(strcmp(buffer, "<") == NULL || strcmp(buffer,""))
+        if (contador >= CAPACIDADE_MAX)
         {
-            fscanf(reader,"%d %20s %c",&Bicicleta.id, &Bicicleta.tipo, &Bicicleta.estado );//TODO FINISH
-
+            printf("CAPACIDADE MAXIMA EXCEDIDA!\n");
+            break;
         }
-        //linha++;
-    }
-    fclose(reader);
 
+        bicicletas[contador].id = id;
+        strcpy(bicicletas[contador].tipo, tipo);
+        bicicletas[contador].estado = estado;
+
+        contador++;
+    }
+
+    fclose(reader);
+    printf("Foram carregadas %d bicicletas.\n", contador);
 }
 
 void bicicletasReader();
