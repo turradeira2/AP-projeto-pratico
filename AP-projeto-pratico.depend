@@ -54,3 +54,22 @@
 	"common.h"
 	"ficheiros.h"
 
+1797874782 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\ficheiros.c
+	"ficheiros.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"common.h"
+
+1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\ficheiros.h
+
+1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\common.h
+
+1797874782 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+	"ficheiros.h"
+
