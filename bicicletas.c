@@ -35,7 +35,7 @@ void bicicletasInstaller()
         exit(1);
     }
 
-    while(fgetc(buffer,linha,reader))
+    while(fgets(buffer,sizeof(buffer),reader) != NULL) // aqui sai o linha, entra sizeof(buffer) comotamanho maximo
     {
         if(strcmp(buffer, "<") = NULL || strcmp(buffer,""))
         {
