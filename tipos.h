@@ -1,5 +1,6 @@
 #ifndef TIPOS_H_INCLUDED
 #define TIPOS_H_INCLUDED
+//A STORA N DEU ENUMS
 typedef enum {
 BTT,
 ESTRADA,
