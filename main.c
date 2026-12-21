@@ -12,8 +12,8 @@
 
 const char file_tarifario_inst[] = "Tarifario_instalacao.txt";
 
-const char file_bicicletas[]= "bicicletas.dat";
-const char file_tarifarios[]= "tarifarios.dat";
+const char file_bicicletas[]= "bicicletas.bin";
+const char file_tarifarios[]= "tarifarios.bin";
 
 int main()
 {

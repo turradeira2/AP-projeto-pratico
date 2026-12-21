@@ -37,7 +37,7 @@
 
 1796667971 /home/toaster/AP-projeto-pratico/common.h
 
-1796667236 source:/home/toaster/AP-projeto-pratico/ficheiros.c
+1797264347 source:/home/toaster/AP-projeto-pratico/ficheiros.c
 	"ficheiros.h"
 	<stdio.h>
 	<stdlib.h>
@@ -46,7 +46,26 @@
 
 1796667825 /home/toaster/AP-projeto-pratico/ficheiros.h
 
-1796667971 source:/home/toaster/AP-projeto-pratico/main.c
+1797264651 source:/home/toaster/AP-projeto-pratico/main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+	"ficheiros.h"
+
+1797874782 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\ficheiros.c
+	"ficheiros.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"common.h"
+
+1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\ficheiros.h
+
+1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\common.h
+
+1797874782 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>

@@ -1,4 +1,4 @@
-#include "bicicletas.h"
+#include "structs.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -8,7 +8,7 @@
 
 const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 
-Bicicleta* alocaBicicletas(int nId, int nTipo, int nEstado)
+Bicicleta* alocaBicicletas(int nId, char nTipo[], char nEstado[])
 {
     Bicicleta* bicicleta;
     bicicleta = (Bicicleta*)malloc(sizeof(Bicicleta));
@@ -19,21 +19,32 @@ Bicicleta* alocaBicicletas(int nId, int nTipo, int nEstado)
     }
 
     bicicleta->id = nId;
-    bicicleta->tipo = nTipo;
-    bicicleta->estado = nEstado;
+    //bicicleta->tipo = (Bicicleta*) nTipo(nId * nTipo * size(Bicicleta.tipo)); /*TODO: FIX*/
+    //bicicleta->estado = nEstado;
 
 }
 
 void bicicletasInstaller()
 {
-
+    int linha = 0;
+    char buffer[256];
     FILE* reader = fopen(file_bicicletas_inst,"r");
     if(reader == NULL)
     {
         printf("ERRO A ABRIR FICHEIRO!\n");
         exit(1);
     }
-    fscanf(reader,"%d", )
+
+    while(fgets(buffer,sizeof(buffer),reader) != NULL) // aqui sai o linha, entra sizeof(buffer) comotamanho maximo
+    {
+        if(strcmp(buffer, "<") = NULL || strcmp(buffer,""))
+        {
+
+        }
+        linha++;
+    }
+
+    fscanf(reader,"%d %20s %c",Bicicleta.id, Bicicleta.tipo, Bicicleta.estado );//TODO FINISH
 
 }
 
