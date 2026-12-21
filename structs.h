@@ -29,6 +29,7 @@ float valorPago;
 EstadoAlu esdado;
 }Aluguer;
 
+/*isto é para ser calculado e dps definido como constante (common.h) */
 //parametros do grupo
 typedef struct {
     int NN;

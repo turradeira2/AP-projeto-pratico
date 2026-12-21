@@ -3,6 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>
+#include <string.h>
 
 #include "common.h"
 #include "structs.h"
@@ -39,14 +40,15 @@ void bicicletasInstaller()
 
     while(fgets(buffer,sizeof(buffer),reader) != NULL) // aqui sai o linha, entra sizeof(buffer) comotamanho maximo
     {
-        if(strcmp(buffer, "<") = NULL || strcmp(buffer,""))
+        if(strcmp(buffer, "<") == NULL || strcmp(buffer,""))
         {
+            fscanf(reader,"%d %20s %c",&Bicicleta.id, &Bicicleta.tipo, &Bicicleta.estado );//TODO FINISH
 
         }
         linha++;
     }
 
-    fscanf(reader,"%d %20s %c",Bicicleta.id, Bicicleta.tipo, Bicicleta.estado );//TODO FINISH
+    //fscanf(reader,"%d %20s %c",&Bicicleta.id, Bicicleta.tipo, &Bicicleta.estado );//TODO FINISH
 
 }
 

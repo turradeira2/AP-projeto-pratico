@@ -7,6 +7,7 @@ ELETRICA,
 INFANTIL,
 }tipoBclt;
 
+// isto se calhar n é necessario
 typedef enum{
 DISPONIVEL= 'D',
 ALUGADA='A',
