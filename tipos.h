@@ -8,7 +8,7 @@ INFANTIL,
 }tipoBclt;
 
 typedef enum{
-DISONIVEL= 'D',
+DISPONIVEL= 'D',
 ALUGADA='A',
 MANUTENCAO='M'
 } EstadoBclt;

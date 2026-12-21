@@ -1,10 +1,12 @@
-#include "structs.h"
+#include "bicicletas.h"
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>
 
 #include "common.h"
+#include "structs.h"
+#include "tipos.h"
 
 const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 
