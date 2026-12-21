@@ -37,6 +37,13 @@ typedef struct {
     int descontLD;//desconto de longa
 }paramtrs_grup;
 
+//struct de tarifarios
+typedef struct{
+tipoBclt tipo;
+float precoHora;
+float precoDia;
+}Tarifario;
+
 //structcentral do programa;
 typedef struct{
     Bicicleta *bicicltas;//Aponta para o conjunto de bicicletas
@@ -47,7 +54,7 @@ typedef struct{
     int totalAlugeres;//Quantidade de alugueres registados
     int capacidadeAlugeres;//Espaço reservado para alugueres
 
-    /*Tarifario*/ tarifarios[4];	//Guarda os quatro tarifários
+    Tarifario tarifarios[4];	//Guarda os quatro tarifários
     int totlTarifarios;//	Quantidade de tarifários carregados
 }DadosApp;
 #endif
