@@ -46,6 +46,10 @@
 		<Unit filename="structs.h">
 			<Option target="&lt;{~None~}&gt;" />
 		</Unit>
+		<Unit filename="tarifarios.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="tarifarios.h" />
 		<Unit filename="tipos.h">
 			<Option target="&lt;{~None~}&gt;" />
 		</Unit>

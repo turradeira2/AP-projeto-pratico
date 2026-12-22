@@ -6,6 +6,7 @@
 #include "common.h"
 #include "bicicletas.h"
 #include "ficheiros.h"
+#include "tarifarios.h"
 
 #define MAX 100
 
@@ -25,29 +26,29 @@ int main()
     if(file1 == NULL)
     {
         bicicletasInstaller();
-
-        //criarFicheiro(file_bicicletas);
     }
-    else{
-    fclose(file1);
+    else
+    {
+        fclose(file1);
     }//se não abrir ,nao vai poder fechar
 
 
-    file1 = fopen(file_tarifarios,"r");
+    file1 = fopen(file_tarifarios,"rb");
     if(file1 == NULL)
     {
-        if(criarFicheiro(file_tarifarios))
-            printf("ERRO A ESCREVER FICHEIRO %s\n",file_tarifarios);
+        tarifariosInstaller();
 
     }
-    else{
-      fclose(file1);
+    else
+    {
+        fclose(file1);
     }//se não abrir ,nao vai poder fechar
 
 
     printf("Hello world!\n");
     return 0;
 }
+
 /*
 if(criarFicheiro(file_bicicletas) == 1)
             printf("ERRO A ESCREVER FICHEIRO %s\n",file_bicicletas);
