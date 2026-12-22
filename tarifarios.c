@@ -62,6 +62,7 @@ void tarifariosInstaller()
     fwrite(tarifarios,sizeof(Tarifarios),contador,file);
     fclose(file);
 
-    free(buffer);
+    //tirei o free buffer , visto q nao é um malloc pode darproblemas
+
     printf("Foram carregadas tarifarios.\n");
 }

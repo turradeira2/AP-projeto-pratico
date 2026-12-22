@@ -70,7 +70,7 @@ void bicicletasInstaller()
     fwrite(bicicletas, sizeof(Bicicleta), contador, file);
     fclose(file);
 
-    free(buffer);
+    /*free(buffer);*/ //vou apagar, não precisa porque nao é malloc e pode dar problemas no futuro!
 
     printf("Foram carregadas %d bicicletas.\n", contador);
 }
