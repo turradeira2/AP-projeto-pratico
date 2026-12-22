@@ -17,6 +17,20 @@ const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
 const char file_bicicletas[]= "bicicletas.bin";
 const char file_tarifarios[]= "tarifarios.bin";
 
+void menu()
+{
+    //menu para selecionar o q fazer
+    printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+    printf("numero de bicicletas disponiveis\n\n"); //placeholder
+    printf("+----------------------------+\n");
+    printf("|----------------------------|\n");
+    printf("| 1)  Verificar Bicicletas   |\n");
+    printf("|----------------------------|\n");
+    printf("+----------------------------+\n");
+
+
+}
+
 int main()
 {
     setlocale(LC_ALL,"portuguese");
@@ -27,22 +41,15 @@ int main()
     {
         bicicletasInstaller();
     }
-    else
-    {
-        fclose(file1);
-    }//se não abrir ,nao vai poder fechar
-
 
     file1 = fopen(file_tarifarios,"rb");
     if(file1 == NULL)
     {
         tarifariosInstaller();
-
     }
-    else
-    {
-        fclose(file1);
-    }//se não abrir ,nao vai poder fechar
+
+    fclose(file1);
+    menu();
 
 
     printf("Hello world!\n");
