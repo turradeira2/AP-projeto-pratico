@@ -26,7 +26,10 @@ int main()
     {
         bicicletasInstaller();
     }
+    else{
     fclose(file1);
+    }//se não abrir ,nao vai poder fechar
+
 
     file1 = fopen(file_tarifarios,"r");
     if(file1 == NULL)
@@ -35,7 +38,10 @@ int main()
             printf("ERRO A ESCREVER FICHEIRO %s\n",file_tarifarios);
 
     }
-    fclose(file1);
+    else{
+      fclose(file1);
+    }//se não abrir ,nao vai poder fechar
+
 
     printf("Hello world!\n");
     return 0;
