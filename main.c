@@ -5,7 +5,6 @@
 
 #include "common.h"
 #include "bicicletas.h"
-#include "ficheiros.h"
 #include "tarifarios.h"
 
 
@@ -23,60 +22,66 @@ void menu()
     int opc;
 
 
-    do{
-    printf("+-----------------------------------------------------------------------------------------------------+\n");
-    printf("|-----------------------------------------------------------------------------------------------------|\n");
-    printf("|                                             BIKERENT                                                |\n");
-    printf("|                                   Gestao de Aluguer - Grupo AO                                      |\n");
-    printf("|                 Disponiveis: --                                      Alugadas: --                   |\n");
-    printf("+-----------------------------------------------------------------------------------------------------+\n");
-    printf("|-----------------------------------------------------------------------------------------------------|\n");
-    printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistisca   0)  Sair  |\n");
-    printf("|-----------------------------------------------------------------------------------------------------|\n");
-    printf("+-----------------------------------------------------------------------------------------------------+\n");
-
-
-    printf("Opcao: ");
-    scanf("%d",&opc);
-    switch(opc)
+    do
     {
-    case 1:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-    printf("+----------------------------------------------------------------------------+\n");
-    printf("|                       Levantamento: por implementar                        |\n");
-    printf("+-------------------------------------------- -------------------------------+\n");
-    printf("\n");
-    printf("\n");
-    printf("\n");
-    printf("\n");
+        printf("+-----------------------------------------------------------------------------------------------------+\n");
+        printf("|-----------------------------------------------------------------------------------------------------|\n");
+        printf("|                                             BIKERENT                                                |\n");
+        printf("|                                   Gestao de Aluguer - Grupo AO                                      |\n");
+        printf("|                 Disponiveis: --                                      Alugadas: --                   |\n");
+        printf("+-----------------------------------------------------------------------------------------------------+\n");
+        printf("|-----------------------------------------------------------------------------------------------------|\n");
+        printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistisca   0)  Sair  |\n");
+        printf("|-----------------------------------------------------------------------------------------------------|\n");
+        printf("+-----------------------------------------------------------------------------------------------------+\n");
 
 
-        break;
-    case 2:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-         printf("Devolucao: por implementar\n");
-        break;
-    case 3:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-     printf("Manutecao: por implementar\n");
-        break;
-    case 4:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-         printf("Listagem: por implementar\n");
-        break;
-    case 5:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-         printf("Estatistica: por implementar\n");
-        break;
-    case 0:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-        printf("A sair...\n");
-        break;
+        printf("Opcao: ");
+        scanf("%d",&opc);
+        switch(opc)
+        {
+            case 1:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("+----------------------------------------------------------------------------+\n");
+                printf("|                       Levantamento: por implementar                        |\n");
+                printf("+-------------------------------------------- -------------------------------+\n");
+                printf("\n");
+                printf("\n");
+                printf("\n");
+                printf("\n");
 
-    default:
-        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-         printf("Opcao invalida\n");
-        break;
+
+                break;
+
+            case 2:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("Devolucao: por implementar\n");
+                break;
+
+            case 3:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("Manutecao: por implementar\n");
+                break;
+
+            case 4:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("Listagem: por implementar\n");
+                break;
+
+            case 5:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("Estatistica: por implementar\n");
+                break;
+
+            case 0:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("A sair...\n");
+                break;
+
+            default:
+                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+                printf("Opcao invalida\n");
+                break;
     }
 
 
