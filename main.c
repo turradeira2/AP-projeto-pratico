@@ -41,12 +41,20 @@ int main()
     {
         bicicletasInstaller();
     }
+    else
+    {
+        fclose(file1);
+    }//se não abrir ,nao vai poder fechar
 
     file1 = fopen(file_tarifarios,"rb");
     if(file1 == NULL)
     {
         tarifariosInstaller();
     }
+    else
+    {
+        fclose(file1);
+    }//se não abrir ,nao vai poder fechar
 
     fclose(file1);
     menu();
