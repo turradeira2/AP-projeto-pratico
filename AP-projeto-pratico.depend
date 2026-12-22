@@ -73,12 +73,13 @@
 	"common.h"
 	"ficheiros.h"
 
-1797887547source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+1797916771source:/home/toaster/GitHub/AP-projeto-pratico/main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
 	<string.h>
 	"common.h"
+	"bicicletas.h"
 	"ficheiros.h"
 
 1797891740/home/toaster/GitHub/AP-projeto-pratico/common.h
@@ -91,4 +92,14 @@
 	<stdlib.h>
 	<locale.h>
 	"common.h"
+
+1797916592source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
+	"bicicletas.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+
+1797905576/home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
 

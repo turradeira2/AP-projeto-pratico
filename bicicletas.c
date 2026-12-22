@@ -7,7 +7,8 @@
 
 #include "common.h"
 
-const char file_bicicletas_inst[] = "Bicicletas_instalacao.txt";
+extern const char file_bicicletas_inst[];
+extern const char file_bicicletas[];
 
 Bicicleta* alocaBicicletas()
 {
@@ -52,7 +53,7 @@ void bicicletasInstaller()
     {
         if (contador >= CAPACIDADE_MAX)
         {
-            printf("CAPACIDADE MAXIMA EXCEDIDA!\n");
+            //printf("CAPACIDADE MAXIMA EXCEDIDA!\n");
             break;
         }
 
@@ -64,8 +65,19 @@ void bicicletasInstaller()
     }
 
     fclose(reader);
+
+    FILE *file = fopen(file_bicicletas,"ab");
+    fwrite(bicicletas, sizeof(Bicicleta), contador, file);
+    fclose(file);
+
     printf("Foram carregadas %d bicicletas.\n", contador);
 }
 
+void bicicletasWriter()
+{
+
+
+}
+
 void bicicletasReader();
-void bicicletasWriter();
+
