@@ -49,8 +49,9 @@ int main()
     }
 
     fclose(file1);
-    menu();
 
+    bicicletasList();
+    //menu();
 
     printf("Hello world!\n");
     return 0;
