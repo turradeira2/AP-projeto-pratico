@@ -1,12 +1,13 @@
 #include "tarifarios.h"
 
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "common.h"
 
-extern const char file_tarifario_inst;
-extern const char file_tarifarios;
+extern const char file_tarifario_inst[];
+extern const char file_tarifarios[];
 
 Tarifarios* alocaTarifarios()
 {
@@ -31,11 +32,12 @@ void tarifariosInstaller()
     char buffer[256];
     FILE* reader = fopen(file_tarifario_inst,"r");
 
-    if(reader == NULL);
+    if(reader == NULL)
     {
         printf("ERRO A ABRIR FICHEIRO!\n");
         exit(1);
     }
+
     fgets(buffer,sizeof(buffer),reader);
 
     Tarifarios* tarifarios = alocaTarifarios();
@@ -47,7 +49,7 @@ void tarifariosInstaller()
 
     while(fscanf(reader,"%19s %f %f", tipo, &precoHora, &precoDia) == 3)
     {
-        strcpy(tarifarios[contador], tipo);
+        strcpy(tarifarios[contador].tipo, tipo);
         tarifarios[contador].precoHora = precoHora;
         tarifarios[contador].precoDia = precoDia;
 
