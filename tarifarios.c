@@ -1,0 +1,65 @@
+#include "tarifarios.h"
+
+#include <stdio.h>
+#include <string.h>
+
+#include "common.h"
+
+extern const char file_tarifario_inst;
+extern const char file_tarifarios;
+
+Tarifarios* alocaTarifarios()
+{
+    Tarifarios* tarifarios =(Tarifarios*)malloc(4*sizeof(Tarifarios));
+    if(tarifarios == NULL)
+    {
+        printf("MEMORIA INSUFICIENTE!\n");
+        return NULL;
+    }
+
+    return tarifarios;
+}
+
+void tarifariosInstaller()
+{
+    char tipo[20];
+    float precoHora;
+    float precoDia;
+
+    int contador = 0;
+
+    char buffer[256];
+    FILE* reader = fopen(file_tarifario_inst,"r");
+
+    if(reader == NULL);
+    {
+        printf("ERRO A ABRIR FICHEIRO!\n");
+        exit(1);
+    }
+    fgets(buffer,sizeof(buffer),reader);
+
+    Tarifarios* tarifarios = alocaTarifarios();
+    if(tarifarios == NULL)
+    {
+        fclose(reader);
+        return;
+    }
+
+    while(fscanf(reader,"%19s %f %f", tipo, &precoHora, &precoDia) == 3)
+    {
+        strcpy(tarifarios[contador], tipo);
+        tarifarios[contador].precoHora = precoHora;
+        tarifarios[contador].precoDia = precoDia;
+
+        contador++;
+    }
+
+    fclose(reader);
+
+    FILE* file = fopen(file_tarifarios,"ab");
+    fwrite(tarifarios,sizeof(Tarifarios),contador,file);
+    fclose(file);
+
+    free(buffer);
+    printf("Foram carregadas tarifarios.\n");
+}

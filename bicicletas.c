@@ -70,6 +70,8 @@ void bicicletasInstaller()
     fwrite(bicicletas, sizeof(Bicicleta), contador, file);
     fclose(file);
 
+    free(buffer);
+
     printf("Foram carregadas %d bicicletas.\n", contador);
 }
 

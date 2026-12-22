@@ -25,8 +25,6 @@ int main()
     if(file1 == NULL)
     {
         bicicletasInstaller();
-
-        //criarFicheiro(file_bicicletas);
     }
     fclose(file1);
 
@@ -42,6 +40,7 @@ int main()
     printf("Hello world!\n");
     return 0;
 }
+
 /*
 if(criarFicheiro(file_bicicletas) == 1)
             printf("ERRO A ESCREVER FICHEIRO %s\n",file_bicicletas);
