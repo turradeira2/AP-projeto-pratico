@@ -66,9 +66,26 @@ void bicicletasInstaller()
 
     fclose(reader);
 
-    FILE *file = fopen(file_bicicletas,"ab");
-    fwrite(bicicletas, sizeof(Bicicleta), contador, file);
+    FILE *file = fopen(file_bicicletas,"wb");
+    if (file == NULL)
+    {
+        printf("ERRO A ABRIR FICHEIRO BINARIO!\n");
+        free(bicicletas);
+        return;
+    }
+
+    size_t gravadas = fwrite(bicicletas, sizeof(Bicicleta),contador,file);
+
+    //fwrite(bicicletas, sizeof(Bicicleta), contador, file);
     fclose(file);
+    if (gravadas != (size_t)contador)
+        printf("ERRO AO GRAVAR BICICLETAS!\n");
+    else
+    {
+        printf("Foram carregadas %d bicicletas.\n", contador);
+    }
+
+    free(bicicletas);
 
     /*free(buffer);*/ //vou apagar, não precisa porque nao é malloc e pode dar problemas no futuro!
 

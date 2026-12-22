@@ -123,13 +123,14 @@
 
 1797905576/home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
 
-1797966155source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+1797966491source:/home/toaster/GitHub/AP-projeto-pratico/main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
 	<string.h>
 	"common.h"
 	"bicicletas.h"
+	"ficheiros.h"
 	"tarifarios.h"
 
 1797959283/home/toaster/GitHub/AP-projeto-pratico/tarifarios.h

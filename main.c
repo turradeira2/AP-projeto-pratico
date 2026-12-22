@@ -5,7 +5,7 @@
 
 #include "common.h"
 #include "bicicletas.h"
-#include "ficheiros.h"
+//#include "ficheiros.h"
 #include "tarifarios.h"
 
 #define MAX 100
