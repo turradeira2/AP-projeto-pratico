@@ -8,7 +8,7 @@
 #include "ficheiros.h"
 #include "tarifarios.h"
 
-#define MAX 100
+
 
 //Ficheiros de instalção
 
@@ -20,13 +20,69 @@ const char file_tarifarios[]= "tarifarios.bin";
 void menu()
 {
     //menu para selecionar o q fazer
-    printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-    printf("numero de bicicletas disponiveis\n\n"); //placeholder
-    printf("+----------------------------+\n");
-    printf("|----------------------------|\n");
-    printf("| 1)  Verificar Bicicletas   |\n");
-    printf("|----------------------------|\n");
-    printf("+----------------------------+\n");
+    int opc;
+
+
+    do{
+    printf("+-----------------------------------------------------------------------------------------------------+\n");
+    printf("|-----------------------------------------------------------------------------------------------------|\n");
+    printf("|                                             BIKERENT                                                |\n");
+    printf("|                                   Gestao de Aluguer - Grupo AO                                      |\n");
+    printf("|                 Disponiveis: --                                      Alugadas: --                   |\n");
+    printf("+-----------------------------------------------------------------------------------------------------+\n");
+    printf("|-----------------------------------------------------------------------------------------------------|\n");
+    printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistisca   0)  Sair  |\n");
+    printf("|-----------------------------------------------------------------------------------------------------|\n");
+    printf("+-----------------------------------------------------------------------------------------------------+\n");
+
+
+    printf("Opcao: ");
+    scanf("%d",&opc);
+    switch(opc)
+    {
+    case 1:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+    printf("+----------------------------------------------------------------------------+\n");
+    printf("|                       Levantamento: por implementar                        |\n");
+    printf("+-------------------------------------------- -------------------------------+\n");
+    printf("\n");
+    printf("\n");
+    printf("\n");
+    printf("\n");
+
+
+        break;
+    case 2:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+         printf("Devolucao: por implementar\n");
+        break;
+    case 3:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+     printf("Manutecao: por implementar\n");
+        break;
+    case 4:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+         printf("Listagem: por implementar\n");
+        break;
+    case 5:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+         printf("Estatistica: por implementar\n");
+        break;
+    case 0:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+        printf("A sair...\n");
+        break;
+
+    default:
+        printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+         printf("Opcao invalida\n");
+        break;
+    }
+
+
+    }
+
+    while(opc != 0);
 
 
 }
@@ -56,12 +112,11 @@ int main()
         fclose(file1);
     }//se não abrir ,nao vai poder fechar
 
-    fclose(file1);
+
     menu();
 
 
-    printf("Hello world!\n");
-    return 0;
+
 }
 
 /*

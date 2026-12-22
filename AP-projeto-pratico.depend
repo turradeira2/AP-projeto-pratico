@@ -83,7 +83,7 @@
 
 1797925820 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\common.h
 
-1797926515 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
+1797973074 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
@@ -91,8 +91,9 @@
 	"common.h"
 	"bicicletas.h"
 	"ficheiros.h"
+	"tarifarios.h"
 
-1797925820 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\bicicletas.c
+1797963298 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\bicicletas.c
 	"bicicletas.h"
 	<stdio.h>
 	<stdlib.h>
@@ -101,4 +102,13 @@
 	"common.h"
 
 1797925820 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\bicicletas.h
+
+1797960357 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\tarifarios.h
+
+1797963298 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\tarifarios.c
+	"tarifarios.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"common.h"
 
