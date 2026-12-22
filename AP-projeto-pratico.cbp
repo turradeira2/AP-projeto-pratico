@@ -36,10 +36,6 @@
 		</Unit>
 		<Unit filename="bicicletas.h" />
 		<Unit filename="common.h" />
-		<Unit filename="ficheiros.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="ficheiros.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>
