@@ -9,6 +9,6 @@ typedef struct
 } Bicicleta;
 
 void bicicletasInstaller();
-void bicicletasWriter();
+void bicicletasList();
 
 #endif // BICICLETAS_H_INCLUDED

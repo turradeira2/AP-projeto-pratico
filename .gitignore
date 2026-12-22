@@ -3,3 +3,6 @@ bin/Debug/bicicletas.dat
 tarifarios.bin
 AP-projeto-pratico.layout
 *.layout
+*.o
+*.layout
+AP-projeto-pratico.layout

@@ -58,11 +58,24 @@ void tarifariosInstaller()
 
     fclose(reader);
 
-    FILE* file = fopen(file_tarifarios,"ab");
-    fwrite(tarifarios,sizeof(Tarifarios),contador,file);
+    FILE* file = fopen(file_tarifarios,"wb");
+    if (file == NULL)
+    {
+        printf("ERRO A ABRIR FICHEIRO BINARIO!\n");
+        free(tarifarios);
+        return;
+    }
+
+    //fwrite(tarifarios,sizeof(Tarifarios),contador,file);
+    size_t gravados = fwrite(tarifarios,sizeof(Tarifarios),contador,file);
     fclose(file);
+
+    if (gravados != (size_t)contador)
+        printf("ERRO AO GRAVAR TARIFARIOS!\n");
+    else
+        printf("Foram carregados %d tarifarios.\n", contador);
 
     //tirei o free buffer , visto q nao é um malloc pode darproblemas
 
-    printf("Foram carregadas tarifarios.\n");
+    free(tarifarios);
 }
