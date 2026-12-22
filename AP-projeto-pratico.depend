@@ -1,16 +1,27 @@
 # depslib dependency file v1.0
-1796162508 source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
+1797916592 source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
 	"bicicletas.h"
 	"common.h"
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
+	"bicicletas.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
 
-1796159939 /home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
+1797905576 /home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
 
-1796162437 /home/toaster/GitHub/AP-projeto-pratico/common.h
+1797891740 /home/toaster/GitHub/AP-projeto-pratico/common.h
 
-1796162975 source:/home/toaster/GitHub/AP-projeto-pratico/ficheiros.c
+1797887547 source:/home/toaster/GitHub/AP-projeto-pratico/ficheiros.c
+	"ficheiros.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"common.h"
 	"ficheiros.h"
 	<stdio.h>
 	<stdlib.h>
@@ -19,12 +30,19 @@
 
 1796163207 /home/toaster/GitHub/AP-projeto-pratico/ficheiros.h
 
-1796162807 source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+1797916771 source:/home/toaster/GitHub/AP-projeto-pratico/main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
 	<string.h>
 	"common.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+	"bicicletas.h"
+	"ficheiros.h"
 
 1796667852 source:/home/toaster/AP-projeto-pratico/bicicletas.c
 	"bicicletas.h"
@@ -63,17 +81,9 @@
 
 1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\ficheiros.h
 
-1797874782 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\common.h
+1797925820 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\common.h
 
-1797874782 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
-	<stdio.h>
-	<stdlib.h>
-	<locale.h>
-	<string.h>
-	"common.h"
-	"ficheiros.h"
-
-1797916771source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+1797926515 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\main.c
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>
@@ -82,18 +92,7 @@
 	"bicicletas.h"
 	"ficheiros.h"
 
-1797891740/home/toaster/GitHub/AP-projeto-pratico/common.h
-
-1796163207/home/toaster/GitHub/AP-projeto-pratico/ficheiros.h
-
-1797887547source:/home/toaster/GitHub/AP-projeto-pratico/ficheiros.c
-	"ficheiros.h"
-	<stdio.h>
-	<stdlib.h>
-	<locale.h>
-	"common.h"
-
-1797957900source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
+1797925820 source:c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\bicicletas.c
 	"bicicletas.h"
 	<stdio.h>
 	<stdlib.h>
@@ -101,14 +100,5 @@
 	<string.h>
 	"common.h"
 
-1797905576/home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
-
-1797959636source:/home/toaster/GitHub/AP-projeto-pratico/tarifarios.c
-	"tarifarios.h"
-	<stdio.h>
-	<stdlib.h>
-	<string.h>
-	"common.h"
-
-1797959283/home/toaster/GitHub/AP-projeto-pratico/tarifarios.h
+1797925820 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\bicicletas.h
 

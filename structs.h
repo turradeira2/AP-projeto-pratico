@@ -1,13 +1,8 @@
-#include "tipos.h"
+#include "bicicletas.h"
 #ifndef STRUCTS_H_INCLUDED
 #define STRUCTS_H_INCLUDED
 
-//para o registro de bicicletas
-typedef struct {
-    int id;
-    tipoBclt tipo;
-    EstadoBclt estado;
-}Bicicleta;
+
 
 //para o regitro de tempo
 typedef struct{
@@ -26,7 +21,7 @@ int idBicicleta;
 Datahora inicio;
 Datahora fim;
 float valorPago;
-EstadoAlu esdado;
+char estado; // A=ativo, C=concluido, X=cancelado
 }Aluguer;
 
 /*isto é para ser calculado e dps definido como constante (common.h) */
@@ -40,7 +35,7 @@ typedef struct {
 
 //struct de tarifarios
 typedef struct{
-tipoBclt tipo;
+char tipo[20];
 float precoHora;
 float precoDia;
 }Tarifario;
