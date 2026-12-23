@@ -8,7 +8,8 @@
 
 
 //para o regitro de tempo
-typedef struct{
+typedef struct
+{
     int dia;
     int mes;
     int ano;

@@ -46,43 +46,44 @@ void menu()
         scanf("%d",&opc);
         switch(opc)
         {
-            case 1:
-               levantamento();
+        case 1:
+            levantamento();
 
-                break;
+            break;
 
-            case 2:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("Devolucao: por implementar\n");
-                break;
+        case 2:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            printf("Devolucao: por implementar\n");
+            break;
 
-            case 3:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("Manutecao: por implementar\n");
-                break;
+        case 3:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            printf("Manutecao: por implementar\n");
+            break;
 
-            case 4:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                bicicletasList();
-                break;
+        case 4:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            bicicletasList();
+            break;
 
-            case 5:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("Estatistica: por implementar\n");
-                break;
+        case 5:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            printf("Estatistica: por implementar\n");
+            break;
 
-            case 0:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("A sair...\n");
-                break;
+        case 0:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            printf("A sair...\n");
+            break;
 
-            default:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("Opcao invalida\n");
-                break;
+        default:
+            printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
+            printf("Opcao invalida\n");
+            break;
         }
         // a pausa entre a opção e o menu seguinte, para a lista não fugir do ecrã
-        if (opc != 0) {
+        if (opc != 0)
+        {
             printf("\nPrima Enter para voltar ao menu...");
             getchar();
             getchar();//Sem o primeiro, a pausa lia o Enter anterior e passava direto, como se nem existisse.

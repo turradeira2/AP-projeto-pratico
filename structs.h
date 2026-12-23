@@ -5,22 +5,25 @@
 
 /*isto é para ser calculado e dps definido como constante (common.h) */
 //parametros do grupo
-typedef struct {
+typedef struct
+{
     int NN;
     int capamax;//capcidademax
     int limDi;//limiar diario
     int descontLD;//desconto de longa
-}paramtrs_grup;
+} paramtrs_grup;
 
 //struct de tarifarios
-typedef struct{
-char tipo[20];
-float precoHora;
-float precoDia;
-}Tarifario;
+typedef struct
+{
+    char tipo[20];
+    float precoHora;
+    float precoDia;
+} Tarifario;
 
 //structcentral do programa;
-typedef struct{
+typedef struct
+{
     Bicicleta *bicicltas;//Aponta para o conjunto de bicicletas
     int totalBicicletas;//Quantidade de bicicletas existentes
     int capacidadeFrota;//Espaço reservado para bicicletas
@@ -31,5 +34,5 @@ typedef struct{
 
     Tarifario tarifarios[4];	//Guarda os quatro tarifários
     int totlTarifarios;//	Quantidade de tarifários carregados
-}DadosApp;
+} DadosApp;
 #endif

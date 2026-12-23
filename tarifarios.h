@@ -9,7 +9,7 @@ typedef struct
     char tipo[20]; // BTT, ESTRADA, ELETRICA, INFANTIL
     float precoHora;
     float precoDia;
-}Tarifarios;
+} Tarifarios;
 
 Tarifarios* tarifariosReader(int *contador);
 void tarifariosInstaller();

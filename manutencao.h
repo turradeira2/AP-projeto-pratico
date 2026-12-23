@@ -6,10 +6,10 @@
 typedef struct
 {
     int id_bicicleta;
-   char motivo[256];
-   Datahora entrada;
-   Datahora saida;
-}Manutencao;
+    char motivo[256];
+    Datahora entrada;
+    Datahora saida;
+} Manutencao;
 
 void regManutencao();
 

@@ -108,7 +108,10 @@ void regManutencao()
     printf("\n%s\n",motivo);
 
     manutencao->entrada = lerDatahora();
-    manutencao->saida = (Datahora){0};
+    manutencao->saida = (Datahora)
+    {
+        0
+    };
 
     bicicletasEdit(id_bicicleta,'M');
 
