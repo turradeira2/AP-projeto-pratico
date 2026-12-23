@@ -10,5 +10,6 @@ typedef struct
 
 void bicicletasInstaller();
 void bicicletasList();
+void bicicletasContEstado(int *diponiveis, int *alugadas, int *manutencao);
 
 #endif // BICICLETAS_H_INCLUDED

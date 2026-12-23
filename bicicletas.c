@@ -168,6 +168,30 @@ void bicicletasList()
     free(bicicletas);
 }
 
+void bicicletasContEstado(int *disponiveis, int *alugadas, int *manutencao)
+{
+    int contador = 0;
+    Bicicleta *bicicletas = bicicletasReader(&contador);
+    if (bicicletas == NULL || contador == 0)
+    {
+        printf("NAO EXISTEM BICICLETAS REGISTADAS!\n");
+        free(bicicletas);
+        return;
+    }
+
+    for (int i = 0; i < contador; i++)
+    {
+        if(bicicletas[i].estado == 'D')
+            (*disponiveis)++;
+        else if(bicicletas[i].estado == 'A')
+            (*alugadas)++;
+        else if(bicicletas[i].estado == 'M')
+            (*manutencao)++;
+    }
+
+    free(bicicletas);
+}
+
 void bicicletasWriter();
 
 

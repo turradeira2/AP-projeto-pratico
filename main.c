@@ -20,15 +20,18 @@ void menu()
 {
     //menu para selecionar o q fazer
     int opc;
+    int bic_disp=0,bic_alug = 0, bic_man = 0;
 
+    //bicicletasContEstado(bic_disp,bic_alug,bic_man):
 
     do
     {
+        bicicletasContEstado(&bic_disp,&bic_alug,&bic_man);
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
         printf("|                                             BIKERENT                                                |\n");
         printf("|                                   Gestao de Aluguer - Grupo AO                                      |\n");
-        printf("|                 Disponiveis: --                                      Alugadas: --                   |\n");
+        printf("|              Disponiveis: %d                 Alugadas: %d                Manutenção: %d             |\n",bic_disp,bic_alug,bic_man);
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
         printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistisca   0)  Sair  |\n");
@@ -82,14 +85,9 @@ void menu()
                 printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
                 printf("Opcao invalida\n");
                 break;
+        }
     }
-
-
-    }
-
     while(opc != 0);
-
-
 }
 
 int main()
