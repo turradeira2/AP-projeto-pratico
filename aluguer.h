@@ -15,7 +15,10 @@ typedef struct
 }Aluguer;
 
 int gerarIdAluguer();
-int gerarRecibo(const Aluguer *aluguer, int tipo);
-void regAluguer();
+void registarDevolucao(void);
+int gerarRecibo(const Aluguer *aluguer, const char tipoBicicleta[], int tipoRecibo);
+void regAluguer(void);
+int calcularHoras(Datahora inicio, Datahora fim);
+float calcularValor(int H, Tarifarios tarifa);
 
 #endif // ALUGUER_H_INCLUDED
