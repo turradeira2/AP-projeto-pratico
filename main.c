@@ -26,6 +26,7 @@ void menu()
 
     do
     {
+
         bicicletasContEstado(&bic_disp,&bic_alug,&bic_man);
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
@@ -68,7 +69,7 @@ void menu()
 
             case 4:
                 printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("Listagem: por implementar\n");
+                bicicletasList();
                 break;
 
             case 5:
@@ -115,10 +116,7 @@ int main()
         fclose(file1);
     }//se não abrir ,nao vai poder fechar
 
-
     menu();
-
-
 
 }
 
