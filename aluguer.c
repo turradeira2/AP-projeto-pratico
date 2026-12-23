@@ -11,7 +11,6 @@
 #include "tarifarios.h"
 
 const char file_aluguer[] = "aluguer.bin";
-const char file_recibo[] = "recibo.txt";
 
 Aluguer* alocaAluguer()
 {
@@ -26,9 +25,20 @@ Aluguer* alocaAluguer()
     return aluguer;
 }
 
-void gerarRecibo(const Aluguer *aluguer, const char *tipoBicicleta)
+void gerarRecibo(const Aluguer *aluguer)
 {
-    FILE *recibo = fopen(file_recibo, "a");
+    char nomeFicheiro[50];
+
+    if (tipo == 1)
+    {
+        snprintf(nomeFicheiro, sizeof(nomeFicheiro),"recibo_%d_inicio.txt", aluguer->id);
+    }
+    else
+    {
+        snprintf(nomeFicheiro, sizeof(nomeFicheiro),"recibo_%d_fim.txt", aluguer->id);
+    }
+
+    FILE *recibo = fopen(nomeFicheiro, "a");
 
     if(recibo == NULL)
     {
@@ -37,7 +47,7 @@ void gerarRecibo(const Aluguer *aluguer, const char *tipoBicicleta)
     }
 
     fprintf(recibo, "========================================\n");
-    fprintf(recibo, "             RECIBO DE ALUGUER\n");
+    fprintf(recibo, "                 RECIBO \n");
     fprintf(recibo, "========================================\n\n");
 
     fprintf(recibo, "ID do aluguer: %d\n", aluguer->id);
@@ -50,6 +60,17 @@ void gerarRecibo(const Aluguer *aluguer, const char *tipoBicicleta)
     fprintf(recibo, "\nEstado: Ativo\n");
     fprintf(recibo, "Valor: Por calcular\n");
     fprintf(recibo, "========================================\n\n");
+
+    if (tipo == 2)
+    {
+        fprintf(recibo, "\nDATA DE CONCLUSAO\n");
+        fprintf(recibo, "%02d/%02d/%04d - %02d:%02d\n", aluguer->fim.dia, aluguer->fim.mes, aluguer->fim.ano, aluguer->fim.hora, aluguer->fim.minuto);
+        fprintf(recibo, "\nVALOR TOTAL: %.2f EUR\n", aluguer->valorPago);
+    }
+    else
+    {
+        fprintf(recibo,"\nESTADO: ALUGUER ATIVO\n");
+    }
 
     fclose(recibo);
     printf("RECIBO GERADO COM SUCESSO!\n");
@@ -193,11 +214,14 @@ void regAluguer()
         printf("ALUGUER REGISTADO! ID: %d\n", aluguer->id);
 
         bicicletasEdit(idBicicleta, 'A');
+
+        gerarRecibo(aluguer, 1);
     }
     else
     {
         printf("ERRO AO REGISTAR ALUGUER!\n");
     }
+
 
     free(bicicletas);
     free(aluguer);

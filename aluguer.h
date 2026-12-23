@@ -15,6 +15,7 @@ typedef struct
 }Aluguer;
 
 int gerarIdAluguer();
+int gerarRecibo(const Aluguer *aluguer, int tipo);
 void regAluguer();
 
 #endif // ALUGUER_H_INCLUDED
