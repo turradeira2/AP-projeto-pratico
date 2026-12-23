@@ -3,16 +3,6 @@
 #define STRUCTS_H_INCLUDED
 
 
-//para o regitro dos alugeres
-typedef struct{
-int id;
-int idBicicleta;
-Datahora inicio;
-Datahora fim;
-float valorPago;
-char estado; // A=ativo, C=concluido, X=cancelado
-}Aluguer;
-
 /*isto é para ser calculado e dps definido como constante (common.h) */
 //parametros do grupo
 typedef struct {
