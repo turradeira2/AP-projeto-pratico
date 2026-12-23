@@ -1,6 +1,17 @@
 #ifndef ALUGUERES_H_INCLUDED
 #define ALUGUERES_H_INCLUDED
 
+//para o regitro dos alugeres
+typedef struct
+{
+    int id;
+    int idBicicleta;
+    Datahora inicio;
+    Datahora fim;
+    float valorPago;
+    char estado; // A=ativo, C=concluido, X=cancelado
+}Aluguer;
+
 void regAluguer(void);
 void levantamento(void);
 int gerarIdAluguer(void);

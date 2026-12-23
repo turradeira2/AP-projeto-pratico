@@ -5,7 +5,6 @@
 
 #include "alugueres.h"
 #include "bicicletas.h"
-#include "structs.h"
 #include "tarifarios.h"
 #include "common.h"
 
