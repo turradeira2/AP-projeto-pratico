@@ -17,6 +17,6 @@ typedef struct{
     int minuto;
 } Datahora;
 
-
+Datahora lerDatahora();
 
 #endif // COMMON_H_INCLUDED

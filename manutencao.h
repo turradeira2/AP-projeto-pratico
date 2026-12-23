@@ -11,4 +11,6 @@ typedef struct
    Datahora saida;
 }Manutencao;
 
+void regManutencao();
+
 #endif // MANUTENCAO_H_INCLUDED

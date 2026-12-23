@@ -5,6 +5,7 @@
 
 #include "common.h"
 #include "bicicletas.h"
+#include "manutencao.h"
 #include "tarifarios.h"
 
 
@@ -72,6 +73,7 @@ void menu()
             case 3:
                 printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
                 printf("Manutecao: por implementar\n");
+                regManutencao();
                 break;
 
             case 4:

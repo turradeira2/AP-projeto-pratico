@@ -139,7 +139,6 @@ Bicicleta* bicicletasReader(int *contador)
     }
 
     return(bicicletas);
-
 }
 
 void bicicletasList()
@@ -186,7 +185,45 @@ void bicicletasContEstado(int *disponiveis, int *alugadas, int *manutencao)
     free(bicicletas);
 }
 
-void bicicletasWriter();
+void bicicletasEdit(int id, char n_est)
+{
+    int contador = 0;
+    int encontrado = 0;
+
+    FILE* edit = fopen(file_bicicletas,"rb+");
+    if (edit == NULL)
+    {
+        printf("ERRO AO ABRIR FICHEIRO!\n");
+        return;
+    }
+
+    Bicicleta bicicleta;
+
+    // Procurar a bicicleta no ficheiro
+    while (fread(&bicicleta, sizeof(Bicicleta), 1, edit) == 1)
+    {
+        if (bicicleta.id == id)
+        {
+            encontrado = 1;
+            break;
+        }
+    }
+
+    if (!encontrado)
+    {
+        printf("BICICLETA NAO ENCONTRADA!\n");
+        fclose(edit);
+        return;
+    }
+
+    // Voltar ao início do registo encontrado
+    fseek(edit, -(long)sizeof(Bicicleta), SEEK_CUR);
+
+    // Sobrescrever o registo
+    fwrite(&bicicleta, sizeof(Bicicleta), 1, edit);
+
+    fclose(edit);
+}
 
 
 

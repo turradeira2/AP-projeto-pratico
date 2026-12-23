@@ -9,7 +9,10 @@ typedef struct
 } Bicicleta;
 
 void bicicletasInstaller();
+Bicicleta* bicicletasReader(int *contador);
 void bicicletasList();
 void bicicletasContEstado(int *diponiveis, int *alugadas, int *manutencao);
+
+void bicicletasEdit(int id, char n_est);
 
 #endif // BICICLETAS_H_INCLUDED
