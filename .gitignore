@@ -10,3 +10,6 @@ AP-projeto-pratico.layout
 bin/Debug/AP-projeto-pratico
 *.layout
 AP-projeto-pratico.layout
+/bin
+*.o
+AP-projeto-pratico.layout
