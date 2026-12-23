@@ -6,7 +6,6 @@
 
 #define CAPACIDADE_MAX 60
 
-
 //para o regitro de tempo
 typedef struct
 {

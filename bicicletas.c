@@ -118,11 +118,13 @@ Bicicleta* bicicletasReader(int *contador)
 
     *contador = reader_size / sizeof(Bicicleta);
 
-    Bicicleta *bicicletas = alocaBicicletas();
+    Bicicleta *bicicletas = malloc(*contador * sizeof(Bicicleta));
 
     if(bicicletas == NULL)
     {
+        printf("MEMORIA INSUFICIENTE!\n");
         fclose(reader);
+        *contador = 0;
         return NULL;
     }
 
@@ -163,6 +165,9 @@ void bicicletasList()
 
 void bicicletasContEstado(int *disponiveis, int *alugadas, int *manutencao)
 {
+    *disponiveis = 0;
+    *alugadas = 0;
+    *manutencao = 0;
     int contador = 0;
     Bicicleta *bicicletas = bicicletasReader(&contador);
     if (bicicletas == NULL || contador == 0)
@@ -185,46 +190,43 @@ void bicicletasContEstado(int *disponiveis, int *alugadas, int *manutencao)
     free(bicicletas);
 }
 
-void bicicletasEdit(int id, char n_est)
+int bicicletasEdit(int id, char n_est)
 {
-    int contador = 0;
-    int encontrado = 0;
+    FILE* edit = fopen(file_bicicletas, "rb+");
 
-    FILE* edit = fopen(file_bicicletas,"rb+");
     if (edit == NULL)
     {
         printf("ERRO AO ABRIR FICHEIRO!\n");
-        return;
+        return 0;
     }
 
     Bicicleta bicicleta;
 
-    // Procurar a bicicleta no ficheiro
     while (fread(&bicicleta, sizeof(Bicicleta), 1, edit) == 1)
     {
         if (bicicleta.id == id)
         {
-            encontrado = 1;
-            break;
+            bicicleta.estado = n_est;
+
+            fseek(edit, -(long)sizeof(Bicicleta), SEEK_CUR);
+
+            if (fwrite(&bicicleta, sizeof(Bicicleta), 1, edit) != 1)
+            {
+                printf("ERRO AO ATUALIZAR BICICLETA!\n");
+                fclose(edit);
+                return 0;
+            }
+
+            fclose(edit);
+            return 1;
         }
     }
 
-    if (!encontrado)
-    {
-        printf("BICICLETA NAO ENCONTRADA!\n");
-        fclose(edit);
-        return;
-    }
-
-    // Voltar ao início do registo encontrado
-    fseek(edit, -(long)sizeof(Bicicleta), SEEK_CUR);
-
-    // Sobrescrever o registo
-    fwrite(&bicicleta, sizeof(Bicicleta), 1, edit);
-
+    printf("BICICLETA NAO ENCONTRADA!\n");
     fclose(edit);
-}
 
+    return 0;
+}
 
 
 

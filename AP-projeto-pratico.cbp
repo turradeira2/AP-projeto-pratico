@@ -33,7 +33,6 @@
 		</Compiler>
 		<Unit filename="alugueres.c">
 			<Option compilerVar="CC" />
-			<Option target="&lt;{~None~}&gt;" />
 		</Unit>
 		<Unit filename="alugueres.h">
 			<Option target="&lt;{~None~}&gt;" />
@@ -42,6 +41,9 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="bicicletas.h" />
+		<Unit filename="common.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="common.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />

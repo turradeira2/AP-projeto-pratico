@@ -21,6 +21,71 @@ Tarifarios* alocaTarifarios()
     return tarifarios;
 }
 
+float calcularValor(long minutos, Tarifarios tarifa)
+{
+    float horas = minutos / 60.0f;
+    float valor;
+
+    if (horas <= LIMIAR_DIARIO)
+        valor = horas * tarifa.precoHora;
+    else
+        valor = (horas / 24.0f) * tarifa.precoDia;
+
+    return valor;
+}
+
+long converterMinutos(Datahora data)
+{
+    long dias = data.ano * 365L
+              + data.mes * 30L
+              + data.dia;
+
+    return dias * 1440L + data.hora * 60L + data.minuto;
+}
+
+Tarifarios* tarifariosReader(int *contador)
+{
+    *contador = 0;
+
+    FILE* file = fopen(file_tarifarios, "rb");
+
+    if (file == NULL)
+        return NULL;
+
+    fseek(file, 0, SEEK_END);
+    long tamanho = ftell(file);
+    rewind(file);
+
+    if (tamanho <= 0 || tamanho % sizeof(Tarifarios) != 0)
+    {
+        fclose(file);
+        return NULL;
+    }
+
+    *contador = (int)(tamanho / sizeof(Tarifarios));
+
+    Tarifarios* tarifarios = malloc(*contador * sizeof(Tarifarios));
+
+    if (tarifarios == NULL)
+    {
+        *contador = 0;
+        fclose(file);
+        return NULL;
+    }
+
+    if (fread(tarifarios, sizeof(Tarifarios), *contador, file)
+        != (size_t)*contador)
+    {
+        free(tarifarios);
+        *contador = 0;
+        fclose(file);
+        return NULL;
+    }
+
+    fclose(file);
+    return tarifarios;
+}
+
 void tarifariosInstaller()
 {
     char tipo[20];
@@ -81,6 +146,7 @@ void tarifariosInstaller()
 }
 
 //mostrar o tarifarios
+/*
 Tarifarios* tarifariosReader(int *contador)
 {
     FILE* reader = fopen(file_tarifarios, "rb");
@@ -117,4 +183,4 @@ Tarifarios* tarifariosReader(int *contador)
     }
 
     return tarifarios;
-}
+}*/

@@ -28,8 +28,8 @@ void menu()
 
     do
     {
-        int bic_disp=0,bic_alug = 0, bic_man = 0;//pra não duplicar os valores
-        bicicletasContEstado(&bic_disp,&bic_alug,&bic_man);
+
+        bicicletasContEstado(&bic_disp,&bic_alug,&bic_man);//isto inicializa valores sempre q chamas
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
         printf("|                                             BIKERENT                                                |\n");
@@ -120,8 +120,3 @@ int main()
     menu();
 
 }
-
-/*
-if(criarFicheiro(file_bicicletas) == 1)
-            printf("ERRO A ESCREVER FICHEIRO %s\n",file_bicicletas);
-*/
