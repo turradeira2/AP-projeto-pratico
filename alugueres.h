@@ -1,6 +1,7 @@
 #ifndef ALUGUERES_H_INCLUDED
 #define ALUGUERES_H_INCLUDED
 
+#include "common.h"
 //para o regitro dos alugeres
 typedef struct
 {

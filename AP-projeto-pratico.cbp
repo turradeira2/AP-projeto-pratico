@@ -33,7 +33,6 @@
 		</Compiler>
 		<Unit filename="alugueres.c">
 			<Option compilerVar="CC" />
-			<Option target="&lt;{~None~}&gt;" />
 		</Unit>
 		<Unit filename="alugueres.h">
 			<Option target="&lt;{~None~}&gt;" />
