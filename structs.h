@@ -5,6 +5,7 @@
 
 /*isto é para ser calculado e dps definido como constante (common.h) */
 //parametros do grupo
+/*
 typedef struct {
     int NN;
     int capamax;//capcidademax

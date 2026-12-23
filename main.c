@@ -119,8 +119,3 @@ int main()
     menu();
 
 }
-
-/*
-if(criarFicheiro(file_bicicletas) == 1)
-            printf("ERRO A ESCREVER FICHEIRO %s\n",file_bicicletas);
-*/
