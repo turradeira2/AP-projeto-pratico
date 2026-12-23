@@ -4,6 +4,7 @@
 typedef struct
 {
     int id;
+    int id_bicicleta;
     char motivo[256];
 }Manutencao;
 
