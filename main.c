@@ -18,6 +18,7 @@ const char file_tarifarios[]= "tarifarios.bin";
 
 void menu()
 {
+    system("chcp 65001 > nul");//Isso põe a consola em UTF-8 e os acentos passam a sair certos.
     //menu para selecionar o q fazer
     int opc;
     int bic_disp=0,bic_alug = 0, bic_man = 0;
@@ -26,16 +27,16 @@ void menu()
 
     do
     {
-
+        int bic_disp=0,bic_alug = 0, bic_man = 0;//pra não duplicar os valores
         bicicletasContEstado(&bic_disp,&bic_alug,&bic_man);
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
         printf("|                                             BIKERENT                                                |\n");
         printf("|                                   Gestao de Aluguer - Grupo AO                                      |\n");
-        printf("|              Disponiveis: %d                 Alugadas: %d                Manutenção: %d             |\n",bic_disp,bic_alug,bic_man);
+        printf("|           Disponiveis: %-3d                 Alugadas: %-3d                Manutencao: %-3d             |\n",bic_disp,bic_alug,bic_man);
         printf("+-----------------------------------------------------------------------------------------------------+\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
-        printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistisca   0)  Sair  |\n");
+        printf("| 1)  Levantamento    2)  Devolucao     3)  Manutencao   4)  Listagens   5)  Estatistica   0)  Sair   |\n");
         printf("|-----------------------------------------------------------------------------------------------------|\n");
         printf("+-----------------------------------------------------------------------------------------------------+\n");
 

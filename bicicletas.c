@@ -132,7 +132,7 @@ Bicicleta* bicicletasReader(int *contador)
         return NULL;
     }
 
-    size_t lidos = fread(bicicletas,sizeof(Bicicleta),reader_size,reader);
+    size_t lidos = fread(bicicletas,sizeof(Bicicleta),*contador,reader);
 
     fclose(reader);
 
