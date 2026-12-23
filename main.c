@@ -6,6 +6,7 @@
 #include "common.h"
 #include "bicicletas.h"
 #include "tarifarios.h"
+#include "alugueres.h"
 
 
 
@@ -18,7 +19,7 @@ const char file_tarifarios[]= "tarifarios.bin";
 
 void menu()
 {
-    system("chcp 65001 > nul");//Isso põe a consola em UTF-8 e os acentos passam a sair certos.
+
     //menu para selecionar o q fazer
     int opc;
     int bic_disp=0,bic_alug = 0, bic_man = 0;
@@ -46,15 +47,7 @@ void menu()
         switch(opc)
         {
             case 1:
-                printf("\e[1;1H\e[2J"); //limpa o ecra (funciona em qualquer sistema)
-                printf("+----------------------------------------------------------------------------+\n");
-                printf("|                       Levantamento: por implementar                        |\n");
-                printf("+-------------------------------------------- -------------------------------+\n");
-                printf("\n");
-                printf("\n");
-                printf("\n");
-                printf("\n");
-
+               levantamento();
 
                 break;
 
@@ -88,13 +81,19 @@ void menu()
                 printf("Opcao invalida\n");
                 break;
         }
+        // a pausa entre a opção e o menu seguinte, para a lista não fugir do ecrã
+        if (opc != 0) {
+            printf("\nPrima Enter para voltar ao menu...");
+            getchar();
+            getchar();//Sem o primeiro, a pausa lia o Enter anterior e passava direto, como se nem existisse.
+        }
     }
     while(opc != 0);
 }
 
 int main()
 {
-    setlocale(LC_ALL,"portuguese");
+    /*setlocale(LC_ALL,"portuguese");*///ta impendido os tarifarios de  chegar por causa dos pontos
 
     // verifica se é a primeira utilização e cria ficheiros se sim
     FILE* file1 = fopen(file_bicicletas,"rb");

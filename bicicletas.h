@@ -11,5 +11,5 @@ typedef struct
 void bicicletasInstaller();
 void bicicletasList();
 void bicicletasContEstado(int *diponiveis, int *alugadas, int *manutencao);
-
+Bicicleta* bicicletasReader(int *contador);//declaracao do leitor que o TIago fez
 #endif // BICICLETAS_H_INCLUDED

@@ -8,6 +8,7 @@ typedef struct
     float precoDia;
 }Tarifarios;
 
+Tarifarios* tarifariosReader(int *contador);
 void tarifariosInstaller();
 
 #endif // TARIFARIOS_H_INCLUDED

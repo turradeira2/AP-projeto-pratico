@@ -79,3 +79,42 @@ void tarifariosInstaller()
 
     free(tarifarios);
 }
+
+//mostrar o tarifarios
+Tarifarios* tarifariosReader(int *contador)
+{
+    FILE* reader = fopen(file_tarifarios, "rb");
+    if (reader == NULL)
+    {
+        printf("ERRO A ABRIR FICHEIRO BINARIO!\n");
+        *contador = 0;
+        return NULL;
+    }
+
+    fseek(reader, 0, SEEK_END);
+    int reader_size = ftell(reader);
+    rewind(reader);
+
+    *contador = reader_size / sizeof(Tarifarios);
+
+    Tarifarios* tarifarios = alocaTarifarios();
+    if (tarifarios == NULL)
+    {
+        fclose(reader);
+        *contador = 0;
+        return NULL;
+    }
+
+    size_t lidos = fread(tarifarios, sizeof(Tarifarios), *contador, reader);
+    fclose(reader);
+
+    if (lidos != (size_t)*contador)
+    {
+        printf("ERRO AO LER TARIFARIOS!\n");
+        free(tarifarios);
+        *contador = 0;
+        return NULL;
+    }
+
+    return tarifarios;
+}
