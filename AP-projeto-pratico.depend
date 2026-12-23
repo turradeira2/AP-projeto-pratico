@@ -140,3 +140,41 @@
 
 1798025469 c:\users\diendelo wilfrid\documents\ipv-estgv\ap\progect\ap-projeto-pratico\manutencao.h
 
+1798041146source:/home/toaster/GitHub/AP-projeto-pratico/bicicletas.c
+	"bicicletas.h"
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+
+1797999500/home/toaster/GitHub/AP-projeto-pratico/bicicletas.h
+
+1798042534/home/toaster/GitHub/AP-projeto-pratico/common.h
+
+1798000654source:/home/toaster/GitHub/AP-projeto-pratico/manutencao.c
+	"manutencao.h"
+	<stdio.h>
+	"bicicletas.h"
+
+1798042676/home/toaster/GitHub/AP-projeto-pratico/manutencao.h
+	"common.h"
+
+1797967070source:/home/toaster/GitHub/AP-projeto-pratico/tarifarios.c
+	"tarifarios.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"common.h"
+
+1797959283/home/toaster/GitHub/AP-projeto-pratico/tarifarios.h
+
+1798042415source:/home/toaster/GitHub/AP-projeto-pratico/main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+	"common.h"
+	"bicicletas.h"
+	"tarifarios.h"
+

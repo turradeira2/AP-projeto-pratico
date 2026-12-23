@@ -104,12 +104,6 @@ Bicicleta* bicicletasReader(int *contador)
         return NULL;
     }
 
-    if (reader == NULL)
-    {
-        printf("ERRO A ABRIR FICHEIRO BINARIO!\n");
-        return NULL;
-    }
-
     fseek(reader, 0, SEEK_END);
     reader_size = ftell(reader);
     rewind(reader);

@@ -6,3 +6,6 @@ AP-projeto-pratico.layout
 *.o
 *.layout
 AP-projeto-pratico.layout
+*.o
+bin/Debug/AP-projeto-pratico
+*.layout

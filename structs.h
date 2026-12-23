@@ -3,17 +3,6 @@
 #define STRUCTS_H_INCLUDED
 
 
-
-//para o regitro de tempo
-typedef struct{
-    int dia;
-    int mes;
-    int ano;
-    int hora;
-    int minuto;
-} Datahora;
-
-
 //para o regitro dos alugeres
 typedef struct{
 int id;
