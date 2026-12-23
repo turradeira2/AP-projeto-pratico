@@ -146,6 +146,7 @@ void tarifariosInstaller()
 }
 
 //mostrar o tarifarios
+/*
 Tarifarios* tarifariosReader(int *contador)
 {
     FILE* reader = fopen(file_tarifarios, "rb");
@@ -182,4 +183,4 @@ Tarifarios* tarifariosReader(int *contador)
     }
 
     return tarifarios;
-}
+}*/
